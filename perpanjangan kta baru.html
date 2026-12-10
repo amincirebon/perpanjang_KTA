@@ -1,0 +1,1800 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <!-- Viewport & Safe-Area Setup for Mobile & Desktop -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#161B40" />
+  <title>Formulir Perpanjangan KTA Satpam — PT Caraka Sakti Utama</title>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Design Tokens -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#0D1129',
+              900: '#161B40',
+              800: '#232A60',
+              700: '#2E3173',
+            },
+            carakagold: {
+              500: '#9E7B14',
+              400: '#C49A18',
+              300: '#E3BD3F',
+            },
+            skybadge: {
+              700: '#0369A1',
+              600: '#0284C7',
+              100: '#E0F2FE',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Prevent horizontal overflow across mobile and desktop viewports */
+    html,
+    body {
+      max-width: 100%;
+      overflow-x: hidden;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+
+    .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    }
+
+    /* Safe-area spacing for mobile bottom action bar */
+    .pb-safe-main {
+      padding-bottom: calc(6rem + env(safe-area-inset-bottom, 0px));
+    }
+
+    .pb-safe-dock {
+      padding-bottom: max(0.75rem, env(safe-area-inset-bottom, 0px));
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-800 antialiased pb-safe-main sm:pb-12">
+  <!-- ===================================================================== -->
+  <!-- 1. BRAND HEADER WITH OFFICIAL CARAKA SHIELD EMBLEM SVG               -->
+  <!-- ===================================================================== -->
+  <header class="bg-navy-900 text-white border-b-4 border-carakagold-400 shadow-md">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-5 sm:py-6">
+      <div class="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-5">
+        <!-- Official CARAKA Shield Emblem SVG -->
+        <div class="flex items-center justify-between sm:justify-start shrink-0">
+          <svg
+            class="w-16 h-18 sm:w-20 sm:h-22 shrink-0 drop-shadow"
+            viewBox="0 0 200 220"
+            xmlns="http://www.w3.org/2000/svg"
+            role="img"
+            aria-label="Lambang Perisai Resmi PT Caraka Sakti Utama"
+          >
+            <!-- Outer Navy Shield -->
+            <path
+              d="M22,6 L178,6 L196,34 C180,68 184,120 184,148 C184,182 142,202 100,216 C58,202 16,182 16,148 C16,120 20,68 4,34 Z"
+              fill="#2E3173"
+              stroke="#161B40"
+              stroke-width="3"
+            />
+            <!-- Gold Banner -->
+            <path d="M24,9 L176,9 L191,33 L9,33 Z" fill="#9E7B14" />
+            <!-- Bold White CARAKA Text -->
+            <text
+              x="100"
+              y="28"
+              text-anchor="middle"
+              fill="#FFFFFF"
+              font-family="Arial Black, Impact, sans-serif"
+              font-weight="900"
+              font-size="22"
+              letter-spacing="5"
+            >
+              CARAKA
+            </text>
+            <!-- Three Gold Stars -->
+            <polygon points="100,45 105,61 122,61 108,71 113,87 100,77 87,87 92,71 78,61 95,61" fill="#C49A18" />
+            <polygon points="56,57 60,69 73,69 62,76 66,88 56,81 46,88 50,76 39,69 52,69" fill="#C49A18" />
+            <polygon points="144,57 148,69 161,69 150,76 154,88 144,81 134,88 138,76 127,69 140,69" fill="#C49A18" />
+            <!-- White Eagle Motif -->
+            <path
+              d="M20,96 C45,112 65,122 72,126 C64,144 68,166 86,174 C86,162 84,154 80,150 C85,142 93,140 102,143 C112,146 116,154 114,162 C108,160 105,161 105,166 C105,172 110,175 116,174 C132,166 136,144 128,126 C135,122 155,112 180,96 L178,148 C178,176 140,196 100,209 C60,196 22,176 22,148 Z"
+              fill="#FFFFFF"
+            />
+            <!-- Wing Feather Stripes -->
+            <g fill="#2E3173">
+              <rect x="20" y="114" width="24" height="5" transform="rotate(14 20 114)" />
+              <rect x="20" y="130" width="24" height="5" transform="rotate(12 20 130)" />
+              <rect x="21" y="146" width="24" height="5" transform="rotate(10 21 146)" />
+              <rect x="25" y="162" width="24" height="5" transform="rotate(16 25 162)" />
+              <rect x="36" y="176" width="24" height="5" transform="rotate(24 36 176)" />
+              <rect x="156" y="114" width="24" height="5" transform="rotate(-14 180 114)" />
+              <rect x="156" y="130" width="24" height="5" transform="rotate(-12 180 130)" />
+              <rect x="155" y="146" width="24" height="5" transform="rotate(-10 179 146)" />
+              <rect x="151" y="162" width="24" height="5" transform="rotate(-16 175 162)" />
+              <rect x="140" y="176" width="24" height="5" transform="rotate(-24 164 176)" />
+            </g>
+          </svg>
+
+          <span class="sm:hidden px-3 py-1 rounded-full bg-carakagold-400/20 border border-carakagold-300/40 text-carakagold-300 text-[11px] font-bold uppercase tracking-wider">
+            KTA Satpam
+          </span>
+        </div>
+
+        <!-- Title & Official Office Info -->
+        <div class="min-w-0 flex-1 space-y-1.5">
+          <div class="hidden sm:inline-block px-3 py-0.5 rounded-full bg-carakagold-400/15 border border-carakagold-300/35 text-carakagold-300 text-[11px] font-bold uppercase tracking-wider">
+            Pusat Pendidikan Satpam • Pagaden • Subang
+          </div>
+          <h1 class="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-white leading-tight">
+            Formulir Perpanjangan KTA Satpam
+          </h1>
+          <p class="text-xs sm:text-sm text-slate-200 leading-relaxed break-words">
+            <strong class="text-white">PT Caraka Sakti Utama</strong> — Jl. Pasar Inpres Kamarung Utara, Pagaden, Subang • Email:
+            <a href="mailto:carakasaktiutama@gmail.com" class="underline hover:text-carakagold-300">carakasaktiutama@gmail.com</a> • WA:
+            <a href="https://wa.me/6285248399537" target="_blank" rel="noopener noreferrer" class="underline text-carakagold-300 hover:text-white">
+              0852-4839-9537
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 pt-6 space-y-6">
+    <!-- =================================================================== -->
+    <!-- 2. KTA SATPAM REFERENCE CARD & PHOTO GUIDELINE                      -->
+    <!-- =================================================================== -->
+    <section aria-labelledby="kta-guide-heading" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <!-- Illustrative KTA Satpam Card (Inline SVG) -->
+        <div class="lg:col-span-6">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-2">
+            Referensi Format Kartu Tanda Anggota Satpam
+          </div>
+          <svg
+            class="w-full h-auto rounded-xl border border-slate-300 shadow-sm bg-white"
+            viewBox="0 0 440 275"
+            xmlns="http://www.w3.org/2000/svg"
+            role="img"
+            aria-label="Referensi Kartu Tanda Anggota Satpam Kepolisian Negara Republik Indonesia Daerah Jawa Barat"
+          >
+            <!-- Outer Card -->
+            <rect x="3" y="3" width="434" height="269" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2" />
+            <!-- Top Blue Header -->
+            <path d="M3,17 Q3,3 17,3 L423,3 Q437,3 437,17 L437,68 L3,68 Z" fill="#1D4ED8" />
+            <text x="220" y="27" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="bold" font-size="13" letter-spacing="0.5">
+              KEPOLISIAN NEGARA REPUBLIK INDONESIA
+            </text>
+            <text x="220" y="48" text-anchor="middle" fill="#E0F2FE" font-family="Arial, sans-serif" font-weight="bold" font-size="12.5" letter-spacing="0.5">
+              DAERAH JAWA BARAT
+            </text>
+
+            <!-- Document Title & KTA Code -->
+            <text x="245" y="88" text-anchor="middle" fill="#0F172A" font-family="Arial, sans-serif" font-weight="bold" font-size="11.5">
+              KARTU TANDA ANGGOTA SATPAM
+            </text>
+            <text x="245" y="104" text-anchor="middle" fill="#1E293B" font-family="Arial, sans-serif" font-weight="bold" font-size="10.5">
+              .../KTA-GP/.../2026/Ditbinmas
+            </text>
+
+            <!-- Photo Box with PDL Cream + Blue Background Indicator -->
+            <rect x="20" y="80" width="76" height="98" rx="6" fill="#0284C7" stroke="#1E293B" stroke-width="1.5" />
+            <!-- PDL Cream Shirt Collar & Shoulder -->
+            <path d="M28,176 C30,152 44,144 58,144 C72,144 86,152 88,176 Z" fill="#E6D2A8" />
+            <circle cx="58" cy="120" r="16.5" fill="#F1C29B" />
+            <text x="58" y="192" text-anchor="middle" fill="#0369A1" font-family="Arial, sans-serif" font-weight="bold" font-size="8.5">
+              PDL CREAM / BG BIRU
+            </text>
+
+            <!-- QR Code Block -->
+            <rect x="20" y="202" width="44" height="44" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+            <rect x="25" y="207" width="11" height="11" fill="#0F172A" />
+            <rect x="47" y="207" width="11" height="11" fill="#0F172A" />
+            <rect x="25" y="229" width="11" height="11" fill="#0F172A" />
+            <rect x="43" y="225" width="6" height="6" fill="#334155" />
+            <rect x="53" y="234" width="6" height="6" fill="#334155" />
+
+            <!-- Identity & Issuance Sample Lines -->
+            <text x="112" y="124" fill="#1E293B" font-family="Arial, sans-serif" font-weight="bold" font-size="9.5">NAMA</text>
+            <rect x="172" y="114" width="246" height="11" rx="3" fill="#E2E8F0" />
+
+            <text x="112" y="141" fill="#1E293B" font-family="Arial, sans-serif" font-weight="bold" font-size="9.5">NO. REG.</text>
+            <rect x="172" y="131" width="246" height="11" rx="3" fill="#E2E8F0" />
+
+            <text x="232" y="162" fill="#334155" font-family="Arial, sans-serif" font-size="9">Dikeluarkan di : Bandung</text>
+            <text x="232" y="175" fill="#334155" font-family="Arial, sans-serif" font-size="9">Pada Tanggal : ...</text>
+            <text x="232" y="188" fill="#334155" font-family="Arial, sans-serif" font-weight="bold" font-size="9">a.n KAPOLDA JAWA BARAT</text>
+            <text x="258" y="200" fill="#334155" font-family="Arial, sans-serif" font-weight="bold" font-size="8.5">DIRBINMAS</text>
+
+            <!-- Validity Footer Line -->
+            <rect x="112" y="218" width="306" height="32" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1" />
+            <text x="265" y="238" text-anchor="middle" fill="#92400E" font-family="Arial, sans-serif" font-weight="bold" font-size="9.5">
+              Berlaku sd : ... • Pastikan No. Reg, No. KTA &amp; Masa Berlaku Sesuai
+            </text>
+          </svg>
+        </div>
+
+        <!-- Photo Rule & Instructions -->
+        <div class="lg:col-span-6 space-y-3.5">
+          <h2 id="kta-guide-heading" class="font-display text-lg sm:text-xl font-extrabold text-navy-900">
+            Panduan Pengisian Perpanjangan KTA
+          </h2>
+
+          <!-- Explicit Photo Guideline -->
+          <div class="rounded-xl bg-skybadge-100 border-2 border-skybadge-600 p-3.5 text-xs sm:text-sm text-skybadge-700 font-bold">
+            Pas foto gunakan PDL cream background biru.
+          </div>
+
+          <ul class="space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li class="flex items-start gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-navy-900 text-carakagold-300 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+              <span>Isi seluruh <strong>20 kolom data</strong> perpanjangan KTA secara lengkap sesuai KTA, KTP, dan Ijazah Gada Pratama.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-navy-900 text-carakagold-300 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+              <span>Unggah <strong>4 berkas</strong> (Upload KTA, Upload KTP, Upload Ijazah Gada Pratama, dan Upload Foto) maksimal 3 MB per berkas.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-navy-900 text-carakagold-300 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+              <span>Setelah formulir dikirim, data &amp; 4 berkas otomatis tersimpan ke <strong>satu subfolder atas nama peserta</strong> di Google Drive, lalu Anda dapat konfirmasi ke WhatsApp <strong>0852-4839-9537</strong>.</span>
+            </li>
+          </ul>
+
+          <!-- Collapsible Google Apps Script Endpoint & Code.gs (Folder Drive ID: 1fJVc_rux4cG-3CQ6AfO8zPZPBmZBAshQ) -->
+          <details class="rounded-xl bg-slate-50 border border-slate-300 p-3.5 text-xs text-slate-700">
+            <summary class="font-bold text-navy-900 cursor-pointer select-none">
+              Integrasi Google Apps Script &amp; Kode doPost(e) (Satu Folder Bernama per Peserta)
+            </summary>
+            <div class="mt-3 space-y-3">
+              <div>
+                <label for="apps-script-endpoint" class="block text-[11px] font-bold uppercase tracking-wide text-slate-600 mb-1">
+                  URL Web App Google Apps Script
+                </label>
+                <div class="flex flex-col sm:flex-row gap-2">
+                  <input
+                    id="apps-script-endpoint"
+                    type="url"
+                    value="https://script.google.com/macros/s/AKfycbzds8hQyTNYCHhCDMUubyq7sDyrb0HV4cMpbG_KbhzQ68Qo1JDVdtnSy73lNi8Y-TvM/exec"
+                    class="flex-1 min-h-[42px] px-3 py-2 rounded-lg bg-white border border-slate-300 font-mono text-[11px] text-navy-900"
+                  />
+                  <button
+                    type="button"
+                    onclick="copyAppsScriptUrl()"
+                    class="min-h-[42px] px-3.5 py-2 rounded-lg bg-navy-900 hover:bg-navy-800 text-white font-bold text-xs cursor-pointer shrink-0"
+                  >
+                    Salin URL
+                  </button>
+                </div>
+                <p id="apps-script-url-msg" class="hidden text-[11px] font-semibold text-emerald-700 mt-1"></p>
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <span class="text-[11px] font-bold uppercase tracking-wide text-slate-600">
+                    Kode Code.gs (Subfolder &amp; Nama Berkas Otomatis)
+                  </span>
+                  <button
+                    type="button"
+                    onclick="copyAppsScriptHandler()"
+                    class="px-3 py-1 rounded-lg bg-slate-200 hover:bg-slate-300 text-navy-900 font-bold text-[11px] cursor-pointer"
+                  >
+                    Salin Kode Code.gs
+                  </button>
+                </div>
+                <p id="apps-script-code-msg" class="hidden text-[11px] font-semibold text-emerald-700 mb-1"></p>
+                <pre
+                  id="apps-script-handler-code"
+                  class="p-3 rounded-lg bg-navy-950 text-emerald-200 text-[11px] overflow-x-auto max-h-56 leading-relaxed"
+                ></pre>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 3. STANDALONE 20-FIELD KTA RENEWAL FORM + 4 UPLOAD SLOTS            -->
+    <!-- =================================================================== -->
+    <form
+      id="kta-renewal-form"
+      onsubmit="handleKtaSubmit(event)"
+      novalidate
+      class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-8 space-y-7"
+    >
+      <div class="border-b border-slate-200 pb-4">
+        <h2 class="font-display text-xl sm:text-2xl font-extrabold text-navy-900">
+          Data Perpanjangan KTA Satpam
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1">
+          Kolom bertanda <span class="text-red-600 font-bold">*</span> wajib diisi.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+        <!-- 1. NAMA LENGKAP -->
+        <div class="sm:col-span-2">
+          <label for="f-nama-lengkap" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            1. NAMA LENGKAP <span class="text-red-600">*</span>
+          </label>
+          <input
+            id="f-nama-lengkap"
+            name="NAMA LENGKAP"
+            type="text"
+            required
+            placeholder="Masukkan nama lengkap sesuai KTP"
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy-900"
+          />
+        </div>
+
+        <!-- 2. TEMPAT TANGGAL LAHIR -->
+        <div>
+          <label for="f-ttl" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            2. TEMPAT TANGGAL LAHIR <span class="text-red-600">*</span>
+          </label>
+          <input
+            id="f-ttl"
+            name="TEMPAT TANGGAL LAHIR"
+            type="text"
+            required
+            placeholder="Contoh: Subang, 12-05-1994"
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy-900"
+          />
+        </div>
+
+        <!-- 3. GOL. DARAH -->
+        <div>
+          <label for="f-gol-darah" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            3. GOL. DARAH <span class="text-red-600">*</span>
+          </label>
+          <select
+            id="f-gol-darah"
+            name="GOL. DARAH"
+            required
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-navy-900"
+          >
+            <option value="">-- Pilih Gol. Darah --</option>
+            <option value="A">A</option>
+            <option value="B">B</option>
+            <option value="AB">AB</option>
+            <option value="O">O</option>
+          </select>
+        </div>
+
+        <!-- 4. NO. HP -->
+        <div>
+          <label for="f-no-hp" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            4. NO. HP <span class="text-red-600">*</span>
+          </label>
+          <input
+            id="f-no-hp"
+            name="NO. HP"
+            type="tel"
+            inputmode="tel"
+            required
+            placeholder="Contoh: 085248399537"
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy-900"
+          />
+        </div>
+
+        <!-- 5. ALAMAT EMAIL -->
+        <div>
+          <label for="f-email" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            5. ALAMAT EMAIL <span class="text-red-600">*</span>
+          </label>
+          <input
+            id="f-email"
+            name="ALAMAT EMAIL"
+            type="email"
+            inputmode="email"
+            required
+            placeholder="contoh@email.com"
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy-900"
+          />
+        </div>
+
+        <!-- 6. NIK KTP -->
+        <div class="sm:col-span-2">
+          <div class="flex items-center justify-between gap-2 mb-1.5">
+            <label for="f-nik" class="block text-xs font-bold uppercase tracking-wide text-navy-900">
+              6. NIK KTP <span class="text-red-600">*</span>
+            </label>
+            <span id="nik-digit-count" class="text-[11px] font-mono font-semibold text-slate-500">0/16 digit</span>
+          </div>
+          <input
+            id="f-nik"
+            name="NIK KTP"
+            type="text"
+            inputmode="numeric"
+            maxlength="16"
+            required
+            oninput="updateNikInput(this)"
+            placeholder="Masukkan 16 digit NIK KTP"
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm font-mono focus:outline-none focus:border-navy-900"
+          />
+        </div>
+
+        <!-- 7. TINGGI BADAN -->
+        <div>
+          <label for="f-tinggi" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            7. TINGGI BADAN
+          </label>
+          <input
+            id="f-tinggi"
+            name="TINGGI BADAN"
+            type="text"
+            inputmode="numeric"
+            placeholder="Tulis hanya angka Contoh: 170"
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy-900"
+          />
+        </div>
+
+        <!-- 8. BERAT BADAN -->
+        <div>
+          <label for="f-berat" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            8. BERAT BADAN
+          </label>
+          <input
+            id="f-berat"
+            name="BERAT BADAN"
+            type="text"
+            inputmode="numeric"
+            placeholder="Tulis hanya angka Contoh: 65"
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy-900"
+          />
+        </div>
+
+        <!-- 9. ALAMAT TINGGAL -->
+        <div class="sm:col-span-2">
+          <label for="f-alamat-tinggal" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            9. ALAMAT TINGGAL <span class="text-red-600">*</span>
+          </label>
+          <textarea
+            id="f-alamat-tinggal"
+            name="ALAMAT TINGGAL"
+            rows="2"
+            required
+            placeholder="Alamat tempat tinggal lengkap (RT/RW, Desa/Kelurahan, Kecamatan, Kabupaten/Kota)"
+            class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy-900"
+          ></textarea>
+        </div>
+
+        <!-- 10. TEMPAT KERJA / PERUSAHAAN -->
+        <div>
+          <label for="f-tempat-kerja" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            10. TEMPAT KERJA / PERUSAHAAN <span class="text-red-600">*</span>
+          </label>
+          <input
+            id="f-tempat-kerja"
+            name="TEMPAT KERJA / PERUSAHAAN"
+            type="text"
+            required
+            placeholder="Nama perusahaan atau lokasi penempatan"
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy-900"
+          />
+        </div>
+
+        <!-- 11. ALAMAT TEMPAT KERJA -->
+        <div>
+          <label for="f-alamat-kerja" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            11. ALAMAT TEMPAT KERJA
+          </label>
+          <input
+            id="f-alamat-kerja"
+            name="ALAMAT TEMPAT KERJA"
+            type="text"
+            placeholder="Alamat lengkap tempat kerja"
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy-900"
+          />
+        </div>
+
+        <!-- 12. KUALIFIKASI (GP / GM) -->
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            12. KUALIFIKASI (GP / GM) <span class="text-red-600">*</span>
+          </label>
+          <input id="f-kualifikasi" name="KUALIFIKASI (GP / GM)" type="hidden" value="GP" />
+          <div class="grid grid-cols-2 gap-2">
+            <button
+              type="button"
+              id="btn-gp"
+              onclick="selectQualification('GP')"
+              class="min-h-[44px] rounded-xl font-bold text-xs sm:text-sm border bg-navy-900 text-white border-navy-900 cursor-pointer transition"
+            >
+              GP
+            </button>
+            <button
+              type="button"
+              id="btn-gm"
+              onclick="selectQualification('GM')"
+              class="min-h-[44px] rounded-xl font-bold text-xs sm:text-sm border bg-white text-slate-700 border-slate-300 hover:bg-slate-50 cursor-pointer transition"
+            >
+              GM
+            </button>
+          </div>
+        </div>
+
+        <!-- 13. NO. REG. KTA -->
+        <div>
+          <label for="f-no-reg-kta" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            13. NO. REG. KTA <span class="text-red-600">*</span>
+          </label>
+          <input
+            id="f-no-reg-kta"
+            name="NO. REG. KTA"
+            type="text"
+            required
+            placeholder="Contoh: 10.26.1021"
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy-900"
+          />
+        </div>
+
+        <!-- 14. NO. KTA -->
+        <div>
+          <label for="f-no-kta" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            14. NO. KTA <span class="text-red-600">*</span>
+          </label>
+          <input
+            id="f-no-kta"
+            name="NO. KTA"
+            type="text"
+            required
+            placeholder="Contoh: 06046/SATPAM-GP/IV/2026/Ditbinmas"
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy-900"
+          />
+        </div>
+
+        <!-- 15. TEMPAT TERBIT KTA -->
+        <div>
+          <label for="f-tempat-terbit" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            15. TEMPAT TERBIT KTA
+          </label>
+          <input
+            id="f-tempat-terbit"
+            name="TEMPAT TERBIT KTA"
+            type="text"
+            placeholder="Contoh: Bandung"
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy-900"
+          />
+        </div>
+
+        <!-- 16. TANGGAL TERBIT -->
+        <div>
+          <label for="f-tanggal-terbit" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            16. TANGGAL TERBIT
+          </label>
+          <input
+            id="f-tanggal-terbit"
+            name="TANGGAL TERBIT"
+            type="date"
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-navy-900"
+          />
+        </div>
+
+        <!-- 17. MASA BERLAKU -->
+        <div>
+          <label for="f-masa-berlaku" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            17. MASA BERLAKU
+          </label>
+          <input
+            id="f-masa-berlaku"
+            name="MASA BERLAKU"
+            type="date"
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy-900"
+          />
+        </div>
+
+        <!-- 18. NO. IJAZAH SATPAM -->
+        <div>
+          <label for="f-no-ijazah" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            18. NO. IJAZAH SATPAM
+          </label>
+          <input
+            id="f-no-ijazah"
+            name="NO. IJAZAH SATPAM"
+            type="text"
+            placeholder="IJ/1449/IV/2026"
+            class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy-900"
+          />
+        </div>
+
+        <!-- 19. JABATAN (ANGGOTA / DANRU) -->
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            19. JABATAN (ANGGOTA / DANRU) <span class="text-red-600">*</span>
+          </label>
+          <input id="f-jabatan" name="JABATAN (ANGGOTA / DANRU)" type="hidden" value="ANGGOTA" />
+          <div class="grid grid-cols-2 gap-2">
+            <button
+              type="button"
+              id="btn-anggota"
+              onclick="selectPosition('ANGGOTA')"
+              class="min-h-[44px] rounded-xl font-bold text-xs sm:text-sm border bg-navy-900 text-white border-navy-900 cursor-pointer transition"
+            >
+              ANGGOTA
+            </button>
+            <button
+              type="button"
+              id="btn-danru"
+              onclick="selectPosition('DANRU')"
+              class="min-h-[44px] rounded-xl font-bold text-xs sm:text-sm border bg-white text-slate-700 border-slate-300 hover:bg-slate-50 cursor-pointer transition"
+            >
+              DANRU
+            </button>
+          </div>
+        </div>
+
+        <!-- 20. ALAMAT PENGIRIMAN KTA SUDAH DICETAK -->
+        <div class="sm:col-span-2">
+          <label for="f-alamat-pengiriman" class="block text-xs font-bold uppercase tracking-wide text-navy-900 mb-1.5">
+            20. ALAMAT PENGIRIMAN KTA SUDAH DICETAK <span class="text-red-600">*</span>
+          </label>
+          <textarea
+            id="f-alamat-pengiriman"
+            name="ALAMAT PENGIRIMAN KTA SUDAH DICETAK"
+            rows="2"
+            required
+            placeholder="Alamat tujuan pengiriman KTA fisik setelah selesai dicetak"
+            class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy-900"
+          ></textarea>
+        </div>
+      </div>
+
+      <!-- ================================================================= -->
+      <!-- 4 MOBILE-FRIENDLY DOCUMENT UPLOAD SLOTS                            -->
+      <!-- ================================================================= -->
+      <div class="rounded-2xl bg-slate-50 border-2 border-navy-900/15 p-4 sm:p-6 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3.5">
+          <div>
+            <h3 class="font-display text-base sm:text-lg font-extrabold text-navy-900">
+              Unggah 4 Berkas Persyaratan
+            </h3>
+            <p class="text-xs text-slate-600 mt-0.5">
+              Format: <strong>JPG, PNG, WEBP, atau PDF</strong> (maks. <strong>3 MB</strong> per berkas). Dapat memilih berkas atau mengambil foto langsung.
+            </p>
+          </div>
+          <span
+            id="docs-counter-badge"
+            class="self-start sm:self-auto px-3 py-1 rounded-full text-xs font-bold bg-white text-navy-900 border border-slate-300 shrink-0"
+          >
+            0 / 4 Berkas Terpilih
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- SLOT 1: UPLOAD KTA -->
+          <div class="bg-white rounded-xl border border-slate-300 p-4 space-y-3">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <div class="text-xs sm:text-sm font-bold text-navy-900">
+                  Upload KTA <span class="text-red-600">*</span>
+                </div>
+                <p class="text-[11px] text-slate-500">Foto atau scan KTA Satpam lama.</p>
+              </div>
+              <span id="badge-kta" class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-600 shrink-0">
+                Kosong
+              </span>
+            </div>
+
+            <input
+              id="input-file-kta"
+              type="file"
+              accept="image/jpeg,image/png,image/webp,application/pdf,.jpg,.jpeg,.png,.webp,.pdf"
+              class="sr-only"
+              onchange="onDocFileChange('kta', this.files)"
+            />
+            <input
+              id="input-cam-kta"
+              type="file"
+              accept="image/*"
+              capture="environment"
+              class="sr-only"
+              onchange="onDocFileChange('kta', this.files)"
+            />
+
+            <div class="grid grid-cols-2 gap-2">
+              <button
+                type="button"
+                onclick="document.getElementById('input-file-kta').click()"
+                class="min-h-[44px] px-3 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-bold cursor-pointer transition"
+              >
+                Pilih File
+              </button>
+              <button
+                type="button"
+                onclick="document.getElementById('input-cam-kta').click()"
+                class="min-h-[44px] px-3 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-navy-900 border border-carakagold-400 text-xs font-bold cursor-pointer transition"
+              >
+                Ambil Foto
+              </button>
+            </div>
+
+            <div id="preview-kta" class="hidden p-2.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center gap-3"></div>
+            <p id="err-kta" class="hidden text-xs font-semibold text-red-600"></p>
+          </div>
+
+          <!-- SLOT 2: UPLOAD KTP -->
+          <div class="bg-white rounded-xl border border-slate-300 p-4 space-y-3">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <div class="text-xs sm:text-sm font-bold text-navy-900">
+                  Upload KTP <span class="text-red-600">*</span>
+                </div>
+                <p class="text-[11px] text-slate-500">Foto atau scan KTP jelas &amp; terbaca.</p>
+              </div>
+              <span id="badge-ktp" class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-600 shrink-0">
+                Kosong
+              </span>
+            </div>
+
+            <input
+              id="input-file-ktp"
+              type="file"
+              accept="image/jpeg,image/png,image/webp,application/pdf,.jpg,.jpeg,.png,.webp,.pdf"
+              class="sr-only"
+              onchange="onDocFileChange('ktp', this.files)"
+            />
+            <input
+              id="input-cam-ktp"
+              type="file"
+              accept="image/*"
+              capture="environment"
+              class="sr-only"
+              onchange="onDocFileChange('ktp', this.files)"
+            />
+
+            <div class="grid grid-cols-2 gap-2">
+              <button
+                type="button"
+                onclick="document.getElementById('input-file-ktp').click()"
+                class="min-h-[44px] px-3 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-bold cursor-pointer transition"
+              >
+                Pilih File
+              </button>
+              <button
+                type="button"
+                onclick="document.getElementById('input-cam-ktp').click()"
+                class="min-h-[44px] px-3 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-navy-900 border border-carakagold-400 text-xs font-bold cursor-pointer transition"
+              >
+                Ambil Foto
+              </button>
+            </div>
+
+            <div id="preview-ktp" class="hidden p-2.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center gap-3"></div>
+            <p id="err-ktp" class="hidden text-xs font-semibold text-red-600"></p>
+          </div>
+
+          <!-- SLOT 3: UPLOAD IJAZAH GADA PRATAMA -->
+          <div class="bg-white rounded-xl border border-slate-300 p-4 space-y-3">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <div class="text-xs sm:text-sm font-bold text-navy-900">
+                  Upload Ijazah Gada Pratama <span class="text-red-600">*</span>
+                </div>
+                <p class="text-[11px] text-slate-500">Foto atau PDF Ijazah Gada Pratama.</p>
+              </div>
+              <span id="badge-ijazah" class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-600 shrink-0">
+                Kosong
+              </span>
+            </div>
+
+            <input
+              id="input-file-ijazah"
+              type="file"
+              accept="image/jpeg,image/png,image/webp,application/pdf,.jpg,.jpeg,.png,.webp,.pdf"
+              class="sr-only"
+              onchange="onDocFileChange('ijazah', this.files)"
+            />
+            <input
+              id="input-cam-ijazah"
+              type="file"
+              accept="image/*"
+              capture="environment"
+              class="sr-only"
+              onchange="onDocFileChange('ijazah', this.files)"
+            />
+
+            <div class="grid grid-cols-2 gap-2">
+              <button
+                type="button"
+                onclick="document.getElementById('input-file-ijazah').click()"
+                class="min-h-[44px] px-3 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-bold cursor-pointer transition"
+              >
+                Pilih File
+              </button>
+              <button
+                type="button"
+                onclick="document.getElementById('input-cam-ijazah').click()"
+                class="min-h-[44px] px-3 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-navy-900 border border-carakagold-400 text-xs font-bold cursor-pointer transition"
+              >
+                Ambil Foto
+              </button>
+            </div>
+
+            <div id="preview-ijazah" class="hidden p-2.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center gap-3"></div>
+            <p id="err-ijazah" class="hidden text-xs font-semibold text-red-600"></p>
+          </div>
+
+          <!-- SLOT 4: UPLOAD FOTO -->
+          <div class="bg-white rounded-xl border border-slate-300 p-4 space-y-3">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <div class="text-xs sm:text-sm font-bold text-navy-900">
+                  Upload Foto <span class="text-red-600">*</span>
+                </div>
+                <p class="text-[11px] font-bold text-skybadge-700">
+                  Pas foto gunakan PDL cream background biru.
+                </p>
+              </div>
+              <span id="badge-foto" class="px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-600 shrink-0">
+                Kosong
+              </span>
+            </div>
+
+            <input
+              id="input-file-foto"
+              type="file"
+              accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp"
+              class="sr-only"
+              onchange="onDocFileChange('foto', this.files)"
+            />
+            <input
+              id="input-cam-foto"
+              type="file"
+              accept="image/*"
+              capture="user"
+              class="sr-only"
+              onchange="onDocFileChange('foto', this.files)"
+            />
+
+            <div class="grid grid-cols-2 gap-2">
+              <button
+                type="button"
+                onclick="document.getElementById('input-file-foto').click()"
+                class="min-h-[44px] px-3 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-bold cursor-pointer transition"
+              >
+                Pilih File
+              </button>
+              <button
+                type="button"
+                onclick="document.getElementById('input-cam-foto').click()"
+                class="min-h-[44px] px-3 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-navy-900 border border-carakagold-400 text-xs font-bold cursor-pointer transition"
+              >
+                Ambil Foto
+              </button>
+            </div>
+
+            <div id="preview-foto" class="hidden p-2.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center gap-3"></div>
+            <p id="err-foto" class="hidden text-xs font-semibold text-red-600"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form Alert Message Box -->
+      <div id="form-alert-box" class="hidden rounded-xl p-4 text-xs sm:text-sm font-medium"></div>
+
+      <!-- Submit Button -->
+      <button
+        type="submit"
+        id="submit-kta-btn"
+        class="w-full min-h-[48px] px-6 py-3.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-extrabold text-sm cursor-pointer transition shadow"
+      >
+        Kirim Data &amp; 4 Berkas Perpanjangan KTA
+      </button>
+    </form>
+
+    <!-- =================================================================== -->
+    <!-- 4. CONFIRMATION RECEIPT CARD                                        -->
+    <!-- =================================================================== -->
+    <section
+      id="receipt-card"
+      class="hidden bg-white rounded-2xl border-2 border-emerald-500/50 shadow-md p-5 sm:p-8 space-y-5"
+      aria-live="polite"
+    >
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 pb-4">
+        <div>
+          <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">
+            Data Terverifikasi &amp; Terkirim
+          </span>
+          <h2 class="font-display text-lg sm:text-xl font-extrabold text-navy-900 mt-1">
+            Ringkasan Data Perpanjangan KTA Satpam
+          </h2>
+          <p id="receipt-meta" class="text-xs text-slate-500 mt-0.5"></p>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button
+            type="button"
+            onclick="copyReceiptSummary()"
+            class="min-h-[42px] px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 border border-slate-300 font-bold text-xs cursor-pointer transition"
+          >
+            Salin Ringkasan
+          </button>
+          <a
+            id="receipt-wa-btn"
+            href="https://wa.me/6285248399537"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="min-h-[42px] px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs inline-flex items-center justify-center transition"
+          >
+            Konfirmasi ke WhatsApp (0852-4839-9537)
+          </a>
+        </div>
+      </div>
+
+      <p id="receipt-copy-status" class="hidden text-xs font-semibold text-emerald-700"></p>
+
+      <div id="receipt-fields" class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm"></div>
+
+      <div class="pt-3 border-t border-slate-200 space-y-2">
+        <div class="text-xs sm:text-sm font-bold text-navy-900">Status 4 Berkas Lampiran</div>
+        <p class="text-xs font-bold text-skybadge-700">Pas foto gunakan PDL cream background biru.</p>
+        <div id="receipt-docs" class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Bottom Sticky Action Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-30 sm:hidden bg-white/95 backdrop-blur border-t border-slate-200 px-3 pt-2 pb-safe-dock shadow-lg">
+    <div class="grid grid-cols-2 gap-2.5 max-w-md mx-auto">
+      <a
+        href="#kta-renewal-form"
+        class="min-h-[44px] rounded-xl bg-navy-900 text-white font-bold text-xs flex items-center justify-center"
+      >
+        Isi Form KTA
+      </a>
+      <a
+        href="https://wa.me/6285248399537"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="min-h-[44px] rounded-xl bg-carakagold-400 text-navy-950 font-extrabold text-xs flex items-center justify-center"
+      >
+        WhatsApp Admin
+      </a>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION JAVASCRIPT                                                -->
+  <!-- ===================================================================== -->
+  <script>
+    const COMPANY_NAME = 'PT Caraka Sakti Utama';
+    const OFFICE_ADDRESS = 'Jl. Pasar Inpres Kamarung Utara, Pagaden, Subang';
+    const COMPANY_EMAIL = 'carakasaktiutama@gmail.com';
+    const WHATSAPP_TARGET = '6285248399537';
+    const PHOTO_RULE_TEXT = 'Pas foto gunakan PDL cream background biru';
+    const DEFAULT_APPS_SCRIPT_URL =
+      'https://script.google.com/macros/s/AKfycbzds8hQyTNYCHhCDMUubyq7sDyrb0HV4cMpbG_KbhzQ68Qo1JDVdtnSy73lNi8Y-TvM/exec';
+    const DRIVE_TARGET_FOLDER_ID = '1fJVc_rux4cG-3CQ6AfO8zPZPBmZBAshQ';
+
+    const APPS_SCRIPT_DO_POST_CODE = `const DRIVE_FOLDER_ID = "1fJVc_rux4cG-3CQ6AfO8zPZPBmZBAshQ";
+
+function doPost(e) {
+  try {
+    var ss = SpreadsheetApp.getActiveSpreadsheet();
+    var sheet = ss.getSheetByName("Perpanjangan_KTA") || ss.getActiveSheet();
+
+    var headers = [
+      "Waktu Kirim",
+      "Nama Lengkap",
+      "Tempat Tanggal Lahir",
+      "Gol. Darah",
+      "No. HP",
+      "Alamat Email",
+      "NIK KTP",
+      "Tinggi Badan",
+      "Berat Badan",
+      "Alamat Tinggal",
+      "Tempat Kerja / Perusahaan",
+      "Alamat Tempat Kerja",
+      "Kualifikasi (GP / GM)",
+      "No. Reg. KTA",
+      "No. KTA",
+      "Tempat Terbit KTA",
+      "Tanggal Terbit",
+      "Masa Berlaku",
+      "No. Ijazah Satpam",
+      "Jabatan (Anggota / Danru)",
+      "Alamat Pengiriman KTA Sudah Dicetak",
+      "Ketentuan Foto",
+      "Nama Folder Peserta",
+      "Link Folder Peserta (Drive)",
+      "Link KTA (Drive)",
+      "Link KTP (Drive)",
+      "Link Ijazah Gada Pratama (Drive)",
+      "Link Foto (Drive)"
+    ];
+
+    if (sheet.getLastRow() === 0) {
+      sheet.appendRow(headers);
+      sheet.getRange(1, 1, 1, headers.length).setFontWeight("bold");
+    }
+
+    var data = {};
+    if (e && e.postData && e.postData.contents) {
+      try {
+        data = JSON.parse(e.postData.contents);
+      } catch (parseErr) {
+        data = e.parameter || {};
+      }
+    } else if (e && e.parameter) {
+      data = e.parameter;
+    }
+
+    function pick(keys) {
+      for (var i = 0; i < keys.length; i++) {
+        var k = keys[i];
+        if (data[k] !== undefined && data[k] !== null && String(data[k]).trim() !== "") {
+          return String(data[k]).trim();
+        }
+      }
+      return "-";
+    }
+
+    function sanitizeLabel(str, fallback) {
+      var clean = String(str || "")
+        .replace(/[\\\\/:*?"<>|]+/g, " ")
+        .replace(/\\s+/g, "_")
+        .replace(/^_+|_+$/g, "");
+      return clean || fallback;
+    }
+
+    function getExtension(fileName, mimeType) {
+      var match = String(fileName || "").match(/\\.([a-zA-Z0-9]+)$/);
+      if (match) return "." + match[1].toLowerCase();
+      var map = {
+        "image/jpeg": ".jpg",
+        "image/png": ".png",
+        "image/webp": ".webp",
+        "application/pdf": ".pdf"
+      };
+      return map[mimeType] || "";
+    }
+
+    var namaLengkap = pick(["NAMA LENGKAP", "Nama Lengkap", "namaLengkap"]);
+    var nikKtp = pick(["NIK KTP", "nikKtp"]).replace(/^'+/, "");
+    var dateStamp = Utilities.formatDate(new Date(), "Asia/Jakarta", "yyyy-MM-dd");
+
+    var cleanName = sanitizeLabel(namaLengkap, "Peserta");
+    var cleanNik = nikKtp && nikKtp !== "-" ? sanitizeLabel(nikKtp, "") : "";
+    var folderName = cleanNik
+      ? cleanName + " - " + cleanNik
+      : cleanName + " - " + dateStamp;
+
+    var rootFolder = DriveApp.getFolderById(DRIVE_FOLDER_ID);
+    var existingFolders = rootFolder.getFoldersByName(folderName);
+    var applicantFolder = existingFolders.hasNext()
+      ? existingFolders.next()
+      : rootFolder.createFolder(folderName);
+
+    var berkas = data.berkas || {};
+
+    function saveFileToApplicantFolder(fileObj, fallbackBase64, fallbackName, fallbackMime, docTag, orderPrefix) {
+      var b64 = (fileObj && fileObj.base64Data) ? fileObj.base64Data : fallbackBase64;
+      var fName = (fileObj && fileObj.fileName) ? fileObj.fileName : fallbackName;
+      var mType = (fileObj && fileObj.mimeType) ? fileObj.mimeType : fallbackMime;
+
+      if (!b64) {
+        return fName ? fName : "-";
+      }
+      var decoded = Utilities.base64Decode(b64);
+      var ext = getExtension(fName, mType);
+      var idPart = cleanNik ? "_" + cleanNik : "";
+      var finalFileName = orderPrefix + "_" + docTag + "_" + cleanName + idPart + ext;
+      var blob = Utilities.newBlob(decoded, mType || "application/octet-stream", finalFileName);
+      var createdFile = applicantFolder.createFile(blob);
+      createdFile.setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW);
+      return createdFile.getUrl();
+    }
+
+    sheet.appendRow([
+      new Date().toLocaleString("id-ID", { timeZone: "Asia/Jakarta" }),
+      namaLengkap,
+      pick(["TEMPAT TANGGAL LAHIR", "Tempat Tanggal Lahir", "tempatTanggalLahir"]),
+      pick(["GOL. DARAH", "Gol. Darah", "golDarah"]),
+      "'" + pick(["NO. HP", "No. HP", "noHp"]),
+      pick(["ALAMAT EMAIL", "Alamat Email", "alamatEmail"]),
+      "'" + (nikKtp || "-"),
+      pick(["TINGGI BADAN", "Tinggi Badan", "tinggiBadan"]),
+      pick(["BERAT BADAN", "Berat Badan", "beratBadan"]),
+      pick(["ALAMAT TINGGAL", "Alamat Tinggal", "alamatTinggal"]),
+      pick(["TEMPAT KERJA / PERUSAHAAN", "Tempat Kerja / Perusahaan", "tempatKerja"]),
+      pick(["ALAMAT TEMPAT KERJA", "Alamat Tempat Kerja", "alamatTempatKerja"]),
+      pick(["KUALIFIKASI (GP / GM)", "KUALIFIKASI: GP/GM", "Kualifikasi", "kualifikasi"]),
+      "'" + pick(["NO. REG. KTA", "No. Reg. KTA", "noRegKta"]),
+      pick(["NO. KTA", "No. KTA", "noKta"]),
+      pick(["TEMPAT TERBIT KTA", "Tempat Terbit KTA", "tempatTerbitKta"]),
+      pick(["TANGGAL TERBIT", "Tanggal Terbit", "tanggalTerbit"]),
+      pick(["MASA BERLAKU", "Masa Berlaku", "masaBerlaku"]),
+      pick(["NO. IJAZAH SATPAM", "No. Ijazah Satpam", "noIjazahSatpam"]),
+      pick(["JABATAN (ANGGOTA / DANRU)", "JABATAN: ANGGOTA/DANRU", "Jabatan", "jabatan"]),
+      pick(["ALAMAT PENGIRIMAN KTA SUDAH DICETAK", "Alamat Pengiriman KTA Sudah Dicetak", "alamatPengiriman"]),
+      pick(["ketentuanFoto", "Ketentuan Foto"]),
+      folderName,
+      applicantFolder.getUrl(),
+      saveFileToApplicantFolder(berkas.kta, data.fileKtaBase64, data.fileKtaName, data.fileKtaMime, "KTA", "01"),
+      saveFileToApplicantFolder(berkas.ktp, data.fileKtpBase64, data.fileKtpName, data.fileKtpMime, "KTP", "02"),
+      saveFileToApplicantFolder(berkas.ijazah, data.fileIjazahBase64, data.fileIjazahName, data.fileIjazahMime, "IJAZAH_GP", "03"),
+      saveFileToApplicantFolder(berkas.foto, data.fileFotoBase64, data.fileFotoName, data.fileFotoMime, "FOTO_PDL_CREAM_BG_BIRU", "04")
+    ]);
+
+    return ContentService
+      .createTextOutput(JSON.stringify({
+        status: "success",
+        rootFolderId: DRIVE_FOLDER_ID,
+        applicantFolderName: folderName,
+        applicantFolderUrl: applicantFolder.getUrl()
+      }))
+      .setMimeType(ContentService.MimeType.JSON);
+  } catch (err) {
+    return ContentService
+      .createTextOutput(JSON.stringify({ status: "error", message: err.toString() }))
+      .setMimeType(ContentService.MimeType.JSON);
+  }
+}`;
+
+    // Exact 20 ordered KTA fields
+    const ORDERED_20_FIELDS = [
+      'NAMA LENGKAP',
+      'TEMPAT TANGGAL LAHIR',
+      'GOL. DARAH',
+      'NO. HP',
+      'ALAMAT EMAIL',
+      'NIK KTP',
+      'TINGGI BADAN',
+      'BERAT BADAN',
+      'ALAMAT TINGGAL',
+      'TEMPAT KERJA / PERUSAHAAN',
+      'ALAMAT TEMPAT KERJA',
+      'KUALIFIKASI (GP / GM)',
+      'NO. REG. KTA',
+      'NO. KTA',
+      'TEMPAT TERBIT KTA',
+      'TANGGAL TERBIT',
+      'MASA BERLAKU',
+      'NO. IJAZAH SATPAM',
+      'JABATAN (ANGGOTA / DANRU)',
+      'ALAMAT PENGIRIMAN KTA SUDAH DICETAK',
+    ];
+
+    // 4 document upload slots
+    const DOC_SLOTS = {
+      kta: { label: 'Upload KTA', maxBytes: 3 * 1024 * 1024, allowPdf: true },
+      ktp: { label: 'Upload KTP', maxBytes: 3 * 1024 * 1024, allowPdf: true },
+      ijazah: { label: 'Upload Ijazah Gada Pratama', maxBytes: 3 * 1024 * 1024, allowPdf: true },
+      foto: { label: 'Upload Foto', maxBytes: 3 * 1024 * 1024, allowPdf: false },
+    };
+
+    const docFilesState = {
+      kta: null,
+      ktp: null,
+      ijazah: null,
+      foto: null,
+    };
+
+    let lastReceiptData = null;
+    let lastReceiptTime = '';
+    let lastReceiptDocs = null;
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const codeEl = document.getElementById('apps-script-handler-code');
+      if (codeEl) {
+        codeEl.textContent = APPS_SCRIPT_DO_POST_CODE;
+      }
+      refreshDocsCounter();
+    });
+
+    function getAppsScriptUrl() {
+      const el = document.getElementById('apps-script-endpoint');
+      const v = el ? el.value.trim() : '';
+      return v || DEFAULT_APPS_SCRIPT_URL;
+    }
+
+    async function copyAppsScriptUrl() {
+      const msgEl = document.getElementById('apps-script-url-msg');
+      const ok = await copyTextSafe(getAppsScriptUrl());
+      if (msgEl) {
+        msgEl.classList.remove('hidden');
+        msgEl.textContent = ok ? 'URL Google Apps Script berhasil disalin.' : 'Gagal menyalin URL.';
+      }
+    }
+
+    async function copyAppsScriptHandler() {
+      const msgEl = document.getElementById('apps-script-code-msg');
+      const ok = await copyTextSafe(APPS_SCRIPT_DO_POST_CODE);
+      if (msgEl) {
+        msgEl.classList.remove('hidden');
+        msgEl.textContent = ok ? 'Kode Code.gs berhasil disalin.' : 'Gagal menyalin kode.';
+      }
+    }
+
+    function updateNikInput(input) {
+      const digits = input.value.replace(/\D/g, '').slice(0, 16);
+      input.value = digits;
+      const counter = document.getElementById('nik-digit-count');
+      counter.textContent = `${digits.length}/16 digit`;
+      counter.className =
+        digits.length === 16
+          ? 'text-[11px] font-mono font-bold text-emerald-700'
+          : 'text-[11px] font-mono font-semibold text-slate-500';
+    }
+
+    function selectQualification(val) {
+      document.getElementById('f-kualifikasi').value = val;
+      const active =
+        'min-h-[44px] rounded-xl font-bold text-xs sm:text-sm border bg-navy-900 text-white border-navy-900 cursor-pointer transition';
+      const inactive =
+        'min-h-[44px] rounded-xl font-bold text-xs sm:text-sm border bg-white text-slate-700 border-slate-300 hover:bg-slate-50 cursor-pointer transition';
+      document.getElementById('btn-gp').className = val === 'GP' ? active : inactive;
+      document.getElementById('btn-gm').className = val === 'GM' ? active : inactive;
+    }
+
+    function selectPosition(val) {
+      document.getElementById('f-jabatan').value = val;
+      const active =
+        'min-h-[44px] rounded-xl font-bold text-xs sm:text-sm border bg-navy-900 text-white border-navy-900 cursor-pointer transition';
+      const inactive =
+        'min-h-[44px] rounded-xl font-bold text-xs sm:text-sm border bg-white text-slate-700 border-slate-300 hover:bg-slate-50 cursor-pointer transition';
+      document.getElementById('btn-anggota').className = val === 'ANGGOTA' ? active : inactive;
+      document.getElementById('btn-danru').className = val === 'DANRU' ? active : inactive;
+    }
+
+    function formatBytes(bytes) {
+      if (!bytes || bytes <= 0) return '0 B';
+      if (bytes < 1024) return `${bytes} B`;
+      const kb = bytes / 1024;
+      if (kb < 1024) return `${kb.toFixed(1)} KB`;
+      return `${(kb / 1024).toFixed(2)} MB`;
+    }
+
+    function setDocError(slot, msg) {
+      const el = document.getElementById(`err-${slot}`);
+      if (!el) return;
+      if (!msg) {
+        el.textContent = '';
+        el.classList.add('hidden');
+      } else {
+        el.textContent = msg;
+        el.classList.remove('hidden');
+      }
+    }
+
+    function refreshDocsCounter() {
+      const badge = document.getElementById('docs-counter-badge');
+      if (!badge) return;
+      const count = Object.values(docFilesState).filter(Boolean).length;
+      badge.textContent = `${count} / 4 Berkas Terpilih`;
+      badge.className =
+        count === 4
+          ? 'self-start sm:self-auto px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-300 shrink-0'
+          : 'self-start sm:self-auto px-3 py-1 rounded-full text-xs font-bold bg-white text-navy-900 border border-slate-300 shrink-0';
+    }
+
+    function renderDocPreview(slot) {
+      const fileData = docFilesState[slot];
+      const preview = document.getElementById(`preview-${slot}`);
+      const badge = document.getElementById(`badge-${slot}`);
+      if (!preview || !badge) return;
+
+      if (!fileData) {
+        preview.classList.add('hidden');
+        preview.innerHTML = '';
+        badge.textContent = 'Kosong';
+        badge.className = 'px-2 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-600 shrink-0';
+        return;
+      }
+
+      badge.textContent = 'Terpilih';
+      badge.className =
+        'px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 shrink-0';
+
+      preview.classList.remove('hidden');
+      preview.innerHTML = '';
+
+      const isPdf = fileData.mimeType === 'application/pdf' || /\.pdf$/i.test(fileData.fileName);
+      if (isPdf) {
+        const pdfIcon = document.createElement('div');
+        pdfIcon.className =
+          'w-14 h-14 rounded-lg bg-red-50 border border-red-200 text-red-700 font-extrabold text-xs flex items-center justify-center shrink-0';
+        pdfIcon.textContent = 'PDF';
+        preview.appendChild(pdfIcon);
+      } else {
+        const img = document.createElement('img');
+        img.src = fileData.dataUrl;
+        img.alt = `Pratinjau ${DOC_SLOTS[slot].label}`;
+        img.className = 'w-14 h-14 rounded-lg object-cover border border-slate-200 bg-white shrink-0';
+        preview.appendChild(img);
+      }
+
+      const meta = document.createElement('div');
+      meta.className = 'flex-1 min-w-0';
+
+      const fname = document.createElement('div');
+      fname.className = 'text-xs font-bold text-navy-900 truncate';
+      fname.textContent = fileData.fileName;
+
+      const fsize = document.createElement('div');
+      fsize.className = 'text-[11px] text-slate-500';
+      fsize.textContent = formatBytes(fileData.fileSize);
+
+      meta.appendChild(fname);
+      meta.appendChild(fsize);
+
+      const actionWrap = document.createElement('div');
+      actionWrap.className = 'flex items-center gap-1.5 shrink-0';
+
+      const replaceBtn = document.createElement('button');
+      replaceBtn.type = 'button';
+      replaceBtn.textContent = 'Ganti';
+      replaceBtn.className =
+        'min-h-[36px] px-2.5 py-1 rounded-lg bg-slate-200 hover:bg-slate-300 text-navy-900 text-[11px] font-bold cursor-pointer';
+      replaceBtn.onclick = () => document.getElementById(`input-file-${slot}`).click();
+
+      const removeBtn = document.createElement('button');
+      removeBtn.type = 'button';
+      removeBtn.textContent = 'Hapus';
+      removeBtn.className =
+        'min-h-[36px] px-2.5 py-1 rounded-lg bg-red-50 hover:bg-red-100 text-red-700 border border-red-200 text-[11px] font-bold cursor-pointer';
+      removeBtn.onclick = () => removeDocFile(slot);
+
+      actionWrap.appendChild(replaceBtn);
+      actionWrap.appendChild(removeBtn);
+
+      preview.appendChild(meta);
+      preview.appendChild(actionWrap);
+    }
+
+    function removeDocFile(slot) {
+      docFilesState[slot] = null;
+      const fInput = document.getElementById(`input-file-${slot}`);
+      const cInput = document.getElementById(`input-cam-${slot}`);
+      if (fInput) fInput.value = '';
+      if (cInput) cInput.value = '';
+      setDocError(slot, '');
+      renderDocPreview(slot);
+      refreshDocsCounter();
+    }
+
+    function readFileAsDataURL(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = () => reject(new Error('Gagal membaca berkas'));
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function onDocFileChange(slot, files) {
+      const cfg = DOC_SLOTS[slot];
+      setDocError(slot, '');
+      if (!files || files.length === 0) return;
+
+      const file = files[0];
+      const extOk = /\.(jpe?g|png|webp|pdf)$/i.test(file.name);
+      const isPdf = file.type === 'application/pdf' || /\.pdf$/i.test(file.name);
+
+      if (isPdf && !cfg.allowPdf) {
+        setDocError(slot, `Untuk Upload Foto gunakan gambar JPG, PNG, atau WEBP (${PHOTO_RULE_TEXT}).`);
+        return;
+      }
+
+      const mimeOk =
+        ['image/jpeg', 'image/png', 'image/webp'].includes(file.type) ||
+        (cfg.allowPdf && file.type === 'application/pdf') ||
+        extOk;
+
+      if (!mimeOk) {
+        setDocError(
+          slot,
+          cfg.allowPdf ? 'Format harus JPG, PNG, WEBP, atau PDF.' : 'Format harus JPG, PNG, atau WEBP.'
+        );
+        return;
+      }
+
+      if (file.size > cfg.maxBytes) {
+        setDocError(slot, `Ukuran berkas (${formatBytes(file.size)}) melebihi batas maksimal 3 MB.`);
+        return;
+      }
+
+      try {
+        const dataUrl = await readFileAsDataURL(file);
+        const commaIdx = String(dataUrl).indexOf(',');
+        const base64Data = commaIdx !== -1 ? String(dataUrl).slice(commaIdx + 1) : '';
+
+        docFilesState[slot] = {
+          slot,
+          label: cfg.label,
+          fileName: file.name,
+          fileSize: file.size,
+          mimeType: file.type || (isPdf ? 'application/pdf' : 'image/jpeg'),
+          dataUrl,
+          base64Data,
+        };
+
+        renderDocPreview(slot);
+        refreshDocsCounter();
+      } catch (_) {
+        setDocError(slot, 'Gagal memuat pratinjau berkas. Silakan coba lagi.');
+      }
+    }
+
+    function showAlertBox(message, isError) {
+      const box = document.getElementById('form-alert-box');
+      if (!box) return;
+      box.classList.remove('hidden');
+      box.textContent = message;
+      box.className = isError
+        ? 'rounded-xl p-4 text-xs sm:text-sm font-semibold bg-red-50 text-red-700 border border-red-200'
+        : 'rounded-xl p-4 text-xs sm:text-sm font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200';
+      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function hideAlertBox() {
+      const box = document.getElementById('form-alert-box');
+      if (box) {
+        box.classList.add('hidden');
+        box.textContent = '';
+      }
+    }
+
+    async function copyTextSafe(text) {
+      if (!text) return false;
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+      } catch (_) {
+        // Fallback below
+      }
+      const area = document.createElement('textarea');
+      area.value = text;
+      area.setAttribute('readonly', '');
+      area.style.position = 'fixed';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.select();
+      const copied = document.execCommand('copy');
+      document.body.removeChild(area);
+      return copied;
+    }
+
+    function buildSummaryText(data, timestamp, docsSnapshot) {
+      const lines = [
+        `FORMULIR PERPANJANGAN KTA SATPAM — ${COMPANY_NAME.toUpperCase()}`,
+        `Alamat Kantor: ${OFFICE_ADDRESS}`,
+        `Email: ${COMPANY_EMAIL} | WA: 0852-4839-9537`,
+        `Waktu Pengisian: ${timestamp}`,
+        '========================================',
+      ];
+
+      ORDERED_20_FIELDS.forEach((key, idx) => {
+        lines.push(`${idx + 1}. ${key} : ${data[key] || '-'}`);
+      });
+
+      lines.push('========================================');
+      lines.push(`BERKAS LAMPIRAN (${PHOTO_RULE_TEXT}):`);
+      Object.keys(DOC_SLOTS).forEach((slot) => {
+        const d = docsSnapshot ? docsSnapshot[slot] : null;
+        const extra = slot === 'foto' ? ` [${PHOTO_RULE_TEXT}]` : '';
+        lines.push(`- ${DOC_SLOTS[slot].label}${extra}: ${d ? `${d.fileName} (${formatBytes(d.fileSize)})` : '-'}`);
+      });
+
+      return lines.join('\n');
+    }
+
+    function renderReceipt(data, timestamp, docsSnapshot) {
+      const card = document.getElementById('receipt-card');
+      const meta = document.getElementById('receipt-meta');
+      const fieldsGrid = document.getElementById('receipt-fields');
+      const docsGrid = document.getElementById('receipt-docs');
+      const waBtn = document.getElementById('receipt-wa-btn');
+
+      meta.textContent = `Waktu: ${timestamp} • ${COMPANY_NAME}`;
+      fieldsGrid.innerHTML = '';
+
+      ORDERED_20_FIELDS.forEach((key, idx) => {
+        const item = document.createElement('div');
+        item.className = 'p-3 rounded-xl bg-slate-50 border border-slate-200';
+
+        const lbl = document.createElement('div');
+        lbl.className = 'text-[10px] font-bold uppercase tracking-wider text-slate-500';
+        lbl.textContent = `${idx + 1}. ${key}`;
+
+        const val = document.createElement('div');
+        val.className = 'font-semibold text-navy-900 mt-0.5 break-words';
+        val.textContent = data[key] || '-';
+
+        item.appendChild(lbl);
+        item.appendChild(val);
+        fieldsGrid.appendChild(item);
+      });
+
+      docsGrid.innerHTML = '';
+      Object.keys(DOC_SLOTS).forEach((slot) => {
+        const d = docsSnapshot ? docsSnapshot[slot] : null;
+        const box = document.createElement('div');
+        box.className = 'p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-2';
+
+        const left = document.createElement('div');
+        left.className = 'min-w-0';
+
+        const title = document.createElement('div');
+        title.className = 'text-xs font-bold text-navy-900';
+        title.textContent = DOC_SLOTS[slot].label;
+
+        const sub = document.createElement('div');
+        sub.className = 'text-[11px] text-slate-600 truncate mt-0.5';
+        sub.textContent = d ? `${d.fileName} (${formatBytes(d.fileSize)})` : 'Tidak ada berkas';
+
+        left.appendChild(title);
+        left.appendChild(sub);
+
+        const pill = document.createElement('span');
+        pill.className = d
+          ? 'px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800 shrink-0'
+          : 'px-2.5 py-1 rounded-full text-[11px] font-bold bg-slate-200 text-slate-700 shrink-0';
+        pill.textContent = d ? 'Terkirim' : 'Kosong';
+
+        box.appendChild(left);
+        box.appendChild(pill);
+        docsGrid.appendChild(box);
+      });
+
+      const summary = buildSummaryText(data, timestamp, docsSnapshot);
+      waBtn.href = `https://wa.me/${WHATSAPP_TARGET}?text=${encodeURIComponent(summary)}`;
+
+      card.classList.remove('hidden');
+      card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    async function copyReceiptSummary() {
+      const statusEl = document.getElementById('receipt-copy-status');
+      if (!lastReceiptData) return;
+      const summary = buildSummaryText(lastReceiptData, lastReceiptTime, lastReceiptDocs);
+      const ok = await copyTextSafe(summary);
+      if (statusEl) {
+        statusEl.classList.remove('hidden');
+        statusEl.textContent = ok ? 'Ringkasan data & berkas berhasil disalin.' : 'Gagal menyalin ringkasan.';
+        statusEl.className = ok ? 'text-xs font-semibold text-emerald-700' : 'text-xs font-semibold text-red-600';
+      }
+    }
+
+    async function handleKtaSubmit(event) {
+      event.preventDefault();
+      hideAlertBox();
+      Object.keys(DOC_SLOTS).forEach((slot) => setDocError(slot, ''));
+
+      const form = document.getElementById('kta-renewal-form');
+      const submitBtn = document.getElementById('submit-kta-btn');
+      const fd = new FormData(form);
+
+      // Build ordered 20-field data object
+      const payload = {};
+      ORDERED_20_FIELDS.forEach((key) => {
+        const raw = fd.get(key);
+        payload[key] = raw ? String(raw).trim() : '';
+      });
+
+      if (payload['TINGGI BADAN'] && !/cm$/i.test(payload['TINGGI BADAN'])) {
+        payload['TINGGI BADAN'] = `${payload['TINGGI BADAN']} cm`;
+      }
+      if (payload['BERAT BADAN'] && !/kg$/i.test(payload['BERAT BADAN'])) {
+        payload['BERAT BADAN'] = `${payload['BERAT BADAN']} kg`;
+      }
+
+      const requiredKeys = [
+        'NAMA LENGKAP',
+        'TEMPAT TANGGAL LAHIR',
+        'GOL. DARAH',
+        'NO. HP',
+        'ALAMAT EMAIL',
+        'NIK KTP',
+        'ALAMAT TINGGAL',
+        'TEMPAT KERJA / PERUSAHAAN',
+        'KUALIFIKASI (GP / GM)',
+        'NO. REG. KTA',
+        'NO. KTA',
+        'JABATAN (ANGGOTA / DANRU)',
+        'ALAMAT PENGIRIMAN KTA SUDAH DICETAK',
+      ];
+
+      for (const reqKey of requiredKeys) {
+        if (!payload[reqKey]) {
+          showAlertBox(`Mohon lengkapi kolom wajib: ${reqKey}.`, true);
+          return;
+        }
+      }
+
+      const missingSlots = [];
+      Object.keys(DOC_SLOTS).forEach((slot) => {
+        if (!docFilesState[slot]) {
+          missingSlots.push(DOC_SLOTS[slot].label);
+          setDocError(slot, 'Berkas wajib diunggah.');
+        }
+      });
+
+      if (missingSlots.length > 0) {
+        showAlertBox(`Mohon lengkapi unggahan berkas: ${missingSlots.join(', ')}.`, true);
+        return;
+      }
+
+      const cleanPhone = payload['NO. HP'].replace(/\D/g, '');
+      if (cleanPhone.length < 8 || cleanPhone.length > 15) {
+        showAlertBox('NO. HP harus berisi 8 hingga 15 digit angka.', true);
+        return;
+      }
+      payload['NO. HP'] = cleanPhone;
+
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload['ALAMAT EMAIL'])) {
+        showAlertBox('Format ALAMAT EMAIL tidak valid.', true);
+        return;
+      }
+
+      const cleanNik = payload['NIK KTP'].replace(/\D/g, '');
+      if (cleanNik.length !== 16) {
+        showAlertBox('NIK KTP harus terdiri dari tepat 16 digit angka.', true);
+        return;
+      }
+      payload['NIK KTP'] = cleanNik;
+
+      const endpointUrl = getAppsScriptUrl();
+      if (!endpointUrl.startsWith('http')) {
+        showAlertBox('URL Google Apps Script tidak valid.', true);
+        return;
+      }
+
+      const totalRawBytes = Object.values(docFilesState).reduce(
+        (sum, item) => sum + (item ? item.fileSize : 0),
+        0
+      );
+      const includeBase64 = Math.ceil(totalRawBytes * 1.37) <= 4.5 * 1024 * 1024;
+
+      const berkasPayload = {};
+      const docsSnapshot = {};
+
+      Object.keys(DOC_SLOTS).forEach((slot) => {
+        const item = docFilesState[slot];
+        berkasPayload[slot] = {
+          label: item.label,
+          fileName: item.fileName,
+          fileSize: item.fileSize,
+          mimeType: item.mimeType,
+          base64Data: includeBase64 ? item.base64Data : '',
+        };
+        docsSnapshot[slot] = {
+          fileName: item.fileName,
+          fileSize: item.fileSize,
+        };
+      });
+
+      submitBtn.disabled = true;
+      const prevBtnText = submitBtn.textContent;
+      submitBtn.textContent = 'Mengirim data & berkas ke Google Drive...';
+
+      // Compatibility aliases so existing Apps Script parsers (camelCase, Title Case, or UPPERCASE) never receive empty fields
+      const compatibilityAliases = {
+        'Nama Lengkap': payload['NAMA LENGKAP'],
+        'Tempat Tanggal Lahir': payload['TEMPAT TANGGAL LAHIR'],
+        'Gol. Darah': payload['GOL. DARAH'],
+        'No. HP': payload['NO. HP'],
+        'Alamat Email': payload['ALAMAT EMAIL'],
+        'Tinggi Badan': payload['TINGGI BADAN'],
+        'Berat Badan': payload['BERAT BADAN'],
+        'Alamat Tinggal': payload['ALAMAT TINGGAL'],
+        'Tempat Kerja / Perusahaan': payload['TEMPAT KERJA / PERUSAHAAN'],
+        'Alamat Tempat Kerja': payload['ALAMAT TEMPAT KERJA'],
+        'KUALIFIKASI: GP/GM': payload['KUALIFIKASI (GP / GM)'],
+        'Kualifikasi': payload['KUALIFIKASI (GP / GM)'],
+        'No. Reg. KTA': payload['NO. REG. KTA'],
+        'No. KTA': payload['NO. KTA'],
+        'Tempat Terbit KTA': payload['TEMPAT TERBIT KTA'],
+        'Tanggal Terbit': payload['TANGGAL TERBIT'],
+        'Masa Berlaku': payload['MASA BERLAKU'],
+        'No. Ijazah Satpam': payload['NO. IJAZAH SATPAM'],
+        'JABATAN: ANGGOTA/DANRU': payload['JABATAN (ANGGOTA / DANRU)'],
+        'Jabatan': payload['JABATAN (ANGGOTA / DANRU)'],
+        'Alamat Pengiriman KTA Sudah Dicetak': payload['ALAMAT PENGIRIMAN KTA SUDAH DICETAK'],
+        namaLengkap: payload['NAMA LENGKAP'],
+        tempatTanggalLahir: payload['TEMPAT TANGGAL LAHIR'],
+        golDarah: payload['GOL. DARAH'],
+        noHp: payload['NO. HP'],
+        alamatEmail: payload['ALAMAT EMAIL'],
+        nikKtp: payload['NIK KTP'],
+        tinggiBadan: payload['TINGGI BADAN'],
+        beratBadan: payload['BERAT BADAN'],
+        alamatTinggal: payload['ALAMAT TINGGAL'],
+        tempatKerja: payload['TEMPAT KERJA / PERUSAHAAN'],
+        alamatTempatKerja: payload['ALAMAT TEMPAT KERJA'],
+        kualifikasi: payload['KUALIFIKASI (GP / GM)'],
+        noRegKta: payload['NO. REG. KTA'],
+        noKta: payload['NO. KTA'],
+        tempatTerbitKta: payload['TEMPAT TERBIT KTA'],
+        tanggalTerbit: payload['TANGGAL TERBIT'],
+        masaBerlaku: payload['MASA BERLAKU'],
+        noIjazahSatpam: payload['NO. IJAZAH SATPAM'],
+        jabatan: payload['JABATAN (ANGGOTA / DANRU)'],
+        alamatPengiriman: payload['ALAMAT PENGIRIMAN KTA SUDAH DICETAK'],
+        fileKtaName: berkasPayload.kta.fileName,
+        fileKtaMime: berkasPayload.kta.mimeType,
+        fileKtaBase64: berkasPayload.kta.base64Data,
+        fileKtpName: berkasPayload.ktp.fileName,
+        fileKtpMime: berkasPayload.ktp.mimeType,
+        fileKtpBase64: berkasPayload.ktp.base64Data,
+        fileIjazahName: berkasPayload.ijazah.fileName,
+        fileIjazahMime: berkasPayload.ijazah.mimeType,
+        fileIjazahBase64: berkasPayload.ijazah.base64Data,
+        fileFotoName: berkasPayload.foto.fileName,
+        fileFotoMime: berkasPayload.foto.mimeType,
+        fileFotoBase64: berkasPayload.foto.base64Data,
+      };
+
+      try {
+        await fetch(endpointUrl, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({
+            ...payload,
+            ...compatibilityAliases,
+            ketentuanFoto: PHOTO_RULE_TEXT,
+            driveFolderId: DRIVE_TARGET_FOLDER_ID,
+            berkas: berkasPayload,
+          }),
+        });
+
+        const now = new Date();
+        lastReceiptTime =
+          now.toLocaleDateString('id-ID', { day: '2-digit', month: '2-digit', year: 'numeric' }) +
+          ' ' +
+          now.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', second: '2-digit' }) +
+          ' WIB';
+        lastReceiptData = { ...payload };
+        lastReceiptDocs = docsSnapshot;
+
+        showAlertBox(
+          includeBase64
+            ? 'Data 20 kolom dan 4 berkas berhasil dikirim ke Google Apps Script & Google Drive.'
+            : 'Data 20 kolom dan metadata berkas berhasil dikirim ke Google Apps Script.',
+          false
+        );
+        renderReceipt(lastReceiptData, lastReceiptTime, lastReceiptDocs);
+
+        form.reset();
+        Object.keys(DOC_SLOTS).forEach((slot) => removeDocFile(slot));
+        selectQualification('GP');
+        selectPosition('ANGGOTA');
+        updateNikInput(document.getElementById('f-nik'));
+      } catch (_) {
+        showAlertBox(
+          'Gagal mengirim data ke Google Apps Script. Silakan periksa koneksi internet atau hubungi WhatsApp 0852-4839-9537.',
+          true
+        );
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = prevBtnText;
+      }
+    }
+  </script>
+</body>
+</html>
